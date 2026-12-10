@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Konfigurasi Jaringan">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fd27a"/><stop offset="1" stop-color="#0f5a4a"/></linearGradient>
+<pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".18"/></pattern></defs>
+<rect width="240" height="150" fill="url(#g)"/><rect width="240" height="150" fill="url(#d)"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M120 78 L50 120M120 78 L190 120M120 78 V122"/></g>
+<rect x="76" y="58" width="88" height="32" rx="8" fill="#0f2f2e" stroke="#fff" stroke-width="3"/>
+<circle cx="94" cy="74" r="4.5" fill="#2fd27a"/><circle cx="110" cy="74" r="4.5" fill="#2fd27a"/><circle cx="126" cy="74" r="4.5" fill="#ff6a2b"/><circle cx="142" cy="74" r="4.5" fill="#2fd27a"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M92 58 L82 34M148 58 L158 34"/></g>
+<g fill="#fff"><rect x="34" y="114" width="32" height="22" rx="4"/><rect x="174" y="114" width="32" height="22" rx="4"/><rect x="104" y="116" width="32" height="22" rx="4"/></g></svg>

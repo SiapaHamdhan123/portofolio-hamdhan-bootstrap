@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Git dan GitHub">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a73"/><stop offset="1" stop-color="#a82a0e"/></linearGradient>
+<pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".18"/></pattern></defs>
+<rect width="240" height="150" fill="url(#g)"/><rect width="240" height="150" fill="url(#d)"/>
+<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"><path d="M90 40 V108M90 70 C90 90 150 80 150 52"/></g>
+<g fill="#fff" stroke="#c43d1a" stroke-width="4"><circle cx="90" cy="40" r="13"/><circle cx="90" cy="110" r="13"/><circle cx="150" cy="50" r="13"/></g></svg>
