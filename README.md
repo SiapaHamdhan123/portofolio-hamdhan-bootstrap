@@ -6,7 +6,7 @@ Website portofolio pribadi untuk **Tugas Praktik Mandiri – Tahap 2 (Project Po
 
 | | Alamat |
 |---|---|
-| Live demo (GitHub Pages) | e at https://siapahamdhan123.github.io/portofolio-hamdhan-bootstrap/ |
+| Live demo (GitHub Pages) | https://siapahamdhan123.github.io/portofolio-hamdhan-bootstrap/ |
 | Repositori GitHub | https://github.com/SiapaHamdhan123/ISI-NAMA-REPO |
 
 > Ganti `ISI-NAMA-REPO` dengan nama repositori yang dipakai setelah website di-deploy.
